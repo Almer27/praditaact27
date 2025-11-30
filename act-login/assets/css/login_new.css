@@ -1,0 +1,160 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #070B17;
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* BG Gradient Glow */
+.background {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 20% 30%, rgba(255,215,0,0.15), transparent),
+              radial-gradient(circle at 80% 70%, rgba(21,101,192,0.18), transparent);
+  z-index: -1;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 18px 50px;
+  background: #0B3A82;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-left span {
+  color: #F2C100;
+}
+
+.nav-right a {
+  margin-left: 20px;
+  font-size: 15px;
+  text-decoration: none;
+  color: white;
+  transition: 0.2s;
+}
+
+.nav-right a:hover {
+  color: #F2C100;
+}
+
+.signup-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: #F2C100;
+  color: #0B3A82 !important;
+  font-weight: 600;
+}
+
+/* LOGIN WRAPPER */
+.login-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+/* CARD */
+.login-card {
+  width: 430px;
+  padding: 40px;
+  background: #0E1628;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0px 10px 40px rgba(0,0,0,0.4);
+  animation: fadeUp 0.6s ease;
+}
+
+@keyframes fadeUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* TEXT */
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 15px;
+  color: #bdbdbd;
+}
+
+/* FORM */
+.form .input-group {
+  margin-bottom: 18px;
+}
+
+.form label {
+  font-size: 14px;
+  color: #dcdcdc;
+}
+
+.form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  background: #111b2e;
+  border: 1px solid #25324a;
+  border-radius: 8px;
+  color: white;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form input:focus {
+  border-color: #F2C100;
+  background: #131f35;
+}
+
+/* BUTTON */
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #F2C100;
+  color: #0B3A82;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-login:hover {
+  background: #ffd84d;
+}
+
+/* BOTTOM TEXT */
+.bottom-text {
+  text-align: center;
+  margin-top: 20px;
+  color: #bdbdbd;
+}
+
+.bottom-text a {
+  color: #F2C100;
+  font-weight: bold;
+}

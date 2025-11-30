@@ -1,0 +1,125 @@
+/* ===========================
+   GLOBAL COLORS
+=========================== */
+:root {
+    --blue: #0032A0;
+    --yellow: #FFD700;
+    --light: #fafafa;
+    --dark: #222;
+    --gray: #777;
+}
+
+/* ===========================
+   BASIC
+=========================== */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: var(--light);
+}
+
+.yellow-bg {
+    background: var(--yellow);
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+    width: 100%;
+    padding: 15px 40px;
+    background: var(--blue);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-small {
+    padding: 6px 14px;
+    background: white;
+    color: var(--blue) !important;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* ===========================
+   AUTH CONTAINER
+=========================== */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px);
+}
+
+.auth-card {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.auth-card h2 {
+    text-align: center;
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+/* ===========================
+   FORMS
+=========================== */
+label {
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: var(--blue);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.subtext {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.subtext a {
+    color: var(--blue);
+    font-weight: 600;
+}
+
+/* ===========================
+   ALERT
+=========================== */
+.alert.error {
+    background: #ffdddd;
+    color: #b30000;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #c30000;
+}

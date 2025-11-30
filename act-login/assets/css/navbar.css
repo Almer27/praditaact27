@@ -1,0 +1,181 @@
+/* NAVBAR CUSTOM SLEEK SEWAKULI STYLE */
+
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    background: #003566;
+    color: #fff;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+
+.nav-inner {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0.8rem 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* BRAND */
+.brand-area {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.brand-logo {
+    background: #ffd60a;
+    color: #003566;
+    font-weight: 800;
+    padding: 6px 12px;
+    border-radius: 12px;
+}
+
+.brand-title {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #e6eef9;
+    font-weight: 500;
+    opacity: .9;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+    color: #ffd60a;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+/* NOTIFICATION */
+.notif-area {
+    position: relative;
+}
+
+.notif-btn {
+    position: relative;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.bell-icon {
+    font-size: 1.4rem;
+}
+
+.notif-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #ff2a2a;
+    color: white;
+    font-size: 0.65rem;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+/* PROFILE AREA */
+.profile-wrapper {
+    position: relative;
+}
+
+.profile-btn {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #001d3d;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.avatar.big {
+    width: 55px;
+    height: 55px;
+    font-size: 1.1rem;
+}
+
+.profile-dropdown {
+    position: absolute;
+    right: 0;
+    top: 48px;
+    background: #ffffff;
+    color: #001d3d;
+    min-width: 230px;
+    border-radius: 14px;
+    padding: 0.8rem 0;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.4);
+    display: none;
+}
+
+.profile-wrapper.show .profile-dropdown {
+    display: block;
+}
+
+/* DROPDOWN */
+.dropdown-header {
+    padding: 0.6rem 1rem;
+    display: flex;
+    gap: 0.7rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.user-info span {
+    font-size: 0.8rem;
+    opacity: .7;
+}
+
+.dropdown-links {
+    display: flex;
+    flex-direction: column;
+    padding: .5rem 0;
+}
+
+.dropdown-links a {
+    padding: .5rem 1.2rem;
+    font-size: .9rem;
+    color: #003566;
+}
+
+.dropdown-links a:hover {
+    background: rgba(0,53,102,0.08);
+}
+
+.logout-btn {
+    display: block;
+    margin-top: .4rem;
+    padding: .55rem 1.2rem;
+    color: #d62828;
+    font-weight: 600;
+}
+
+.logout-btn:hover {
+    background: rgba(214,40,40,0.1);
+}
